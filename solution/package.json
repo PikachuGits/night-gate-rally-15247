@@ -1,0 +1,25 @@
+{
+  "name": "nightgate-solution",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node serve.mjs build",
+    "dev": "npm run build && node serve.mjs",
+    "test": "npm run build && node judge/check.mjs",
+    "live": "npm run build && node judge/check.mjs live",
+    "fault": "npm run build && node judge/check.mjs fault",
+    "smoke": "node judge/starter.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.170.0",
+    "playwright": "1.66.0",
+    "typescript": "5.8.3"
+  }
+}

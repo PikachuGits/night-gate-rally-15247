@@ -1,0 +1,56 @@
+node v22.22.3
+npm 10.9.8
+
+[starter]
+$ npm ci
+
+added 9 packages in 435ms
+$ npm run build
+
+> nightgate-starter@1.0.0 build
+> tsc -p tsconfig.json && node serve.mjs build
+
+$ PORT=0 npm run dev
+
+> nightgate-starter@1.0.0 dev
+> npm run build && node serve.mjs
+
+
+> nightgate-starter@1.0.0 build
+> tsc -p tsconfig.json && node serve.mjs build
+
+Nightgate  http://127.0.0.1:55901/  (Ctrl+C)
+200 index.html 816 bytes
+200 main.js 1644 bytes
+200 world.js 13771 bytes
+200 three.js 691648 bytes
+200 three-license.txt 1081 bytes
+200 style.css 501 bytes
+starter PASS, dev server stopped
+
+[solution]
+$ npm ci
+
+added 11 packages in 509ms
+$ npm run build
+
+> nightgate-solution@1.0.0 build
+> tsc -p tsconfig.json && node serve.mjs build
+
+$ PORT=0 npm run dev
+
+> nightgate-solution@1.0.0 dev
+> npm run build && node serve.mjs
+
+
+> nightgate-solution@1.0.0 build
+> tsc -p tsconfig.json && node serve.mjs build
+
+Nightgate  http://127.0.0.1:55913/  (Ctrl+C)
+200 index.html 2752 bytes
+200 main.js 4542 bytes
+200 world.js 13771 bytes
+200 three.js 691648 bytes
+200 three-license.txt 1081 bytes
+200 style.css 7503 bytes
+solution PASS, dev server stopped

@@ -1,0 +1,97 @@
+{
+  "records": [
+    {
+      "input": null,
+      "expected": {
+        "lane": "左",
+        "running": false,
+        "webgl": true
+      },
+      "actual": {
+        "lane": "左",
+        "running": false,
+        "key": "按键回显　·　等待输入",
+        "webgl": true
+      }
+    },
+    {
+      "input": "Enter",
+      "expected": {
+        "lane": "左",
+        "running": true,
+        "webgl": true
+      },
+      "actual": {
+        "lane": "左",
+        "running": true,
+        "key": "按键回显　·　Enter",
+        "webgl": true
+      }
+    },
+    {
+      "input": "d",
+      "expected": {
+        "lane": "右",
+        "running": true,
+        "webgl": true
+      },
+      "actual": {
+        "lane": "右",
+        "running": true,
+        "key": "按键回显　·　KeyD",
+        "webgl": true
+      }
+    },
+    {
+      "input": "Escape",
+      "expected": {
+        "lane": "右",
+        "running": false,
+        "webgl": true
+      },
+      "actual": {
+        "lane": "右",
+        "running": false,
+        "key": "按键回显　·　Escape",
+        "webgl": true
+      }
+    },
+    {
+      "input": "300 ms pause",
+      "expected": "49.38 s",
+      "actual": "49.38 s"
+    },
+    {
+      "input": "a",
+      "expected": {
+        "lane": "左",
+        "running": false,
+        "webgl": true
+      },
+      "actual": {
+        "lane": "左",
+        "running": false,
+        "key": "按键回显　·　KeyA",
+        "webgl": true
+      }
+    },
+    {
+      "input": "r",
+      "expected": {
+        "lane": "左",
+        "running": false,
+        "webgl": true
+      },
+      "actual": {
+        "lane": "左",
+        "running": false,
+        "key": "按键回显　·　KeyR",
+        "webgl": true
+      }
+    },
+    {
+      "status": "PASS"
+    }
+  ],
+  "errors": []
+}

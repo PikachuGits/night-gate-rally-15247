@@ -1,0 +1,9 @@
+body{margin:0;background:#101330;color:white;font:600 1.3vw/1.8 "PingFang SC",sans-serif}
+canvas{width:100vw;height:100vh;display:block}
+aside,footer{position:fixed;left:4%;background:#0a0e27ed;padding:1.5vw 2vw;border-left:4px solid #43ffe2}
+aside{top:7%}footer{bottom:4%;font-size:.95em}
+.mark{color:#43ffe2;font:900 italic 1.1vw Arial;letter-spacing:.13em}
+h1{margin:0;font-size:3.8vw;transform:skew(-10deg)}
+strong{font:italic 900 4vw Arial;color:#ffdb36}
+.note{color:#b6bedd}
+#key{color:#ff7691}

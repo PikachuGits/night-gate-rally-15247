@@ -1,0 +1,322 @@
+[
+  {
+    "type": "environment",
+    "node": "v22.22.3",
+    "chromium": "160.0.8195.19",
+    "mode": "live",
+    "seed": 15247
+  },
+  {
+    "type": "mouse",
+    "target": "发车"
+  },
+  {
+    "type": "mouse",
+    "x": 1210,
+    "y": 115,
+    "frame": 43,
+    "lane": 0
+  },
+  {
+    "type": "assert",
+    "label": "L01 miss sky",
+    "frame": 44,
+    "expected": {
+      "lane": 0,
+      "phase": "run"
+    },
+    "actual": {
+      "lane": 0,
+      "phase": "run"
+    },
+    "ok": true
+  },
+  {
+    "type": "mouse",
+    "x": 886,
+    "y": 464,
+    "frame": 47,
+    "lane": 1
+  },
+  {
+    "type": "assert",
+    "label": "L01 pick right",
+    "frame": 49,
+    "expected": {
+      "lane": 1
+    },
+    "actual": {
+      "lane": 1
+    },
+    "ok": true
+  },
+  {
+    "type": "mouse",
+    "x": 421,
+    "y": 464,
+    "frame": 91,
+    "lane": 0
+  },
+  {
+    "type": "assert",
+    "label": "L01 pick left",
+    "frame": 92,
+    "expected": {
+      "lane": 0
+    },
+    "actual": {
+      "lane": 0
+    },
+    "ok": true
+  },
+  {
+    "type": "key",
+    "key": "d",
+    "frame": 95,
+    "lane": 1
+  },
+  {
+    "type": "assert",
+    "label": "L01 steer right",
+    "frame": 96,
+    "expected": {
+      "lane": 1
+    },
+    "actual": {
+      "lane": 1
+    },
+    "ok": true
+  },
+  {
+    "type": "key",
+    "key": "a",
+    "frame": 99,
+    "lane": 0
+  },
+  {
+    "type": "assert",
+    "label": "L01 steer left",
+    "frame": 100,
+    "expected": {
+      "lane": 0
+    },
+    "actual": {
+      "lane": 0
+    },
+    "ok": true
+  },
+  {
+    "type": "key",
+    "key": "Escape",
+    "frame": 102,
+    "lane": 0
+  },
+  {
+    "type": "key",
+    "key": "d",
+    "frame": 102,
+    "lane": 0
+  },
+  {
+    "type": "assert",
+    "label": "L01 pause",
+    "frame": 102,
+    "expected": {
+      "phase": "pause",
+      "units": 1020,
+      "remaining": 2898,
+      "lane": 0,
+      "frame": 102
+    },
+    "actual": {
+      "phase": "pause",
+      "units": 1020,
+      "remaining": 2898,
+      "lane": 0,
+      "frame": 102
+    },
+    "ok": true
+  },
+  {
+    "type": "key",
+    "key": "Escape",
+    "frame": 103,
+    "lane": 0
+  },
+  {
+    "type": "assert",
+    "label": "L01 gate 1",
+    "frame": 604,
+    "expected": {
+      "next": 1,
+      "route": 0
+    },
+    "actual": {
+      "next": 1,
+      "route": 0
+    },
+    "ok": true
+  },
+  {
+    "type": "assert",
+    "label": "L01 gate 2",
+    "frame": 1323,
+    "expected": {
+      "next": 2,
+      "route": 0
+    },
+    "actual": {
+      "next": 2,
+      "route": 0
+    },
+    "ok": true
+  },
+  {
+    "type": "assert",
+    "label": "L01 gate 3",
+    "frame": 2044,
+    "expected": {
+      "next": 3,
+      "route": 1
+    },
+    "actual": {
+      "next": 3,
+      "route": 1
+    },
+    "ok": true
+  },
+  {
+    "type": "mouse",
+    "x": 886,
+    "y": 464,
+    "frame": 2058,
+    "lane": 1
+  },
+  {
+    "type": "assert",
+    "label": "L01 pick finish lane",
+    "frame": 2061,
+    "expected": {
+      "lane": 1
+    },
+    "actual": {
+      "lane": 1
+    },
+    "ok": true
+  },
+  {
+    "type": "assert",
+    "label": "L01 finish",
+    "frame": 2520,
+    "expected": {
+      "phase": "win",
+      "score": 480,
+      "remaining": 480,
+      "splits": [
+        600,
+        1320,
+        2040
+      ],
+      "frame": 2520
+    },
+    "actual": {
+      "phase": "win",
+      "score": 480,
+      "remaining": 480,
+      "splits": [
+        600,
+        1320,
+        2040
+      ],
+      "frame": 2520
+    },
+    "ok": true
+  },
+  {
+    "type": "assert",
+    "label": "L01 logical frames",
+    "frame": 2520,
+    "expected": {
+      "count": 2521
+    },
+    "actual": {
+      "count": 2521
+    },
+    "ok": true
+  },
+  {
+    "type": "key",
+    "key": "r",
+    "frame": 0,
+    "lane": 0
+  },
+  {
+    "type": "assert",
+    "label": "L01 restart",
+    "frame": 0,
+    "expected": {
+      "frame": 0,
+      "lane": 0,
+      "next": 0,
+      "phase": "ready",
+      "remaining": 3000,
+      "score": null
+    },
+    "actual": {
+      "frame": 0,
+      "lane": 0,
+      "next": 0,
+      "phase": "ready",
+      "remaining": 3000,
+      "score": null
+    },
+    "ok": true
+  },
+  {
+    "type": "key",
+    "key": "Enter",
+    "frame": 6,
+    "lane": 0
+  },
+  {
+    "type": "key",
+    "key": "d",
+    "frame": 11,
+    "lane": 1
+  },
+  {
+    "type": "assert",
+    "label": "L01 wrong color",
+    "frame": 600,
+    "expected": {
+      "frame": 600,
+      "phase": "loss",
+      "reason": "错色",
+      "score": null
+    },
+    "actual": {
+      "frame": 600,
+      "phase": "loss",
+      "reason": "错色",
+      "score": null
+    },
+    "ok": true
+  },
+  {
+    "type": "assert",
+    "label": "browser errors",
+    "frame": null,
+    "expected": {
+      "errors": []
+    },
+    "actual": {
+      "errors": []
+    },
+    "ok": true
+  },
+  {
+    "type": "PASS",
+    "assertions": 15,
+    "shots": 7
+  }
+]

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>夜航灯门 · NIGHTGATE</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./three.js"}}</script>
+</head>
+<body data-phase="ready">
+<canvas id="city" aria-label="夜间高架赛道，点击路面选择车道"></canvas>
+<div id="shade"></div><div id="wind"></div>
+<header>
+  <div class="brand"><i></i><i></i><i></i>NIGHT<span>GATE</span></div>
+  <div class="tools">
+    <button id="pause" data-key="Escape" aria-label="暂停或继续">Ⅱ</button>
+    <button id="sound" aria-label="切换音效"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z"/><path d="M15 8Q19 12 15 16M18 5Q25 12 18 19"/></svg></button>
+  </div>
+</header>
+<section id="intro">
+  <div class="tag"><em>07</em> 湾区高架 <b></b> 夜间计时赛</div>
+  <h1>夜航<span>灯门</span></h1>
+  <div class="sub">N I G H T G A T E　 <span> / / </span>　 4 2 0 M</div>
+  <div class="tabs"><button id="normal" class="selected">标准赛</button><button id="expert">极限赛</button><small><kbd>X</kbd> 切换</small></div>
+  <div id="plan">50 秒内依次穿过 <b class="blue">蓝</b> › <b class="gold">黄</b> › <b class="red">红</b> 门，错色出局。<br>过门剩余 ≥ 25 秒走左道，否则右道。按末门指示冲线。</div>
+  <button id="go" class="cta" data-key="Enter">发车 <small>ENTER ↵</small><strong>❯❯</strong></button>
+</section>
+<section id="dash">
+  <div class="timer"><label>剩余时间　/　SEC</label><div id="time"></div></div>
+  <div id="target"><div id="seq"></div><div id="guide"></div><div id="call"></div></div>
+  <div id="flash"></div>
+  <div id="toast"></div>
+  <div id="tele"><span id="speed"></span> M/S <div id="fuel"></div><label id="reserve"></label></div>
+  <div id="nav"><div id="route"></div><div id="lane"></div></div>
+  <div id="km"><span id="meter"></span> / 420 M</div>
+  <div id="progress"><div id="fill"></div><b></b><b></b><b></b><b></b></div>
+</section>
+<section id="end">
+  <div class="tag" id="kind"></div><h2 id="result"></h2>
+  <div id="stats"></div><div id="explain"></div>
+  <button class="cta" id="retry" data-key="KeyR">重新开局 <small>R</small> <strong>↻</strong></button>
+</section>
+<footer><div><kbd data-key="KeyA">A</kbd><kbd data-key="KeyD">D</kbd> 换道　或点路面</div><div><kbd data-key="KeyW">W</kbd> 加速</div><div><kbd data-key="Space">空格</kbd> 制动</div><div><kbd data-key="Escape">ESC</kbd> 暂停</div><div><kbd data-key="KeyR">R</kbd> 重开</div><span id="extra"></span></footer>
+<script type="module" src="./main.js"></script>
+</body></html>

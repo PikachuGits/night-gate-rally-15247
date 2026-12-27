@@ -1,0 +1,526 @@
+[
+  {
+    "type": "environment",
+    "node": "v22.22.3",
+    "chromium": "160.0.8195.19",
+    "mode": "fault",
+    "seed": 15247
+  },
+  {
+    "type": "fault",
+    "mutation": ">= to > at 25 s; isolated response only"
+  },
+  {
+    "type": "input",
+    "id": "T06",
+    "frame": 0,
+    "key": "r",
+    "action": "press",
+    "observed": 0,
+    "phase": "ready",
+    "lane": 0
+  },
+  {
+    "type": "assert",
+    "label": "T06 reset",
+    "frame": 0,
+    "expected": {
+      "phase": "ready",
+      "lane": 0,
+      "next": 0,
+      "color": "蓝",
+      "ports": "蓝红",
+      "frame": 0,
+      "units": 0,
+      "speed": 10,
+      "remaining": 3000,
+      "score": null,
+      "route": 0,
+      "splits": [],
+      "routes": [],
+      "boost": 600,
+      "reason": "",
+      "brake": false,
+      "sprint": false,
+      "checks": 0
+    },
+    "actual": {
+      "phase": "ready",
+      "lane": 0,
+      "next": 0,
+      "color": "蓝",
+      "ports": "蓝红",
+      "frame": 0,
+      "units": 0,
+      "speed": 10,
+      "remaining": 3000,
+      "score": null,
+      "route": 0,
+      "splits": [],
+      "routes": [],
+      "boost": 600,
+      "reason": "",
+      "brake": false,
+      "sprint": false,
+      "checks": 0
+    },
+    "ok": true
+  },
+  {
+    "type": "input",
+    "id": "T06",
+    "frame": 0,
+    "key": "Enter",
+    "action": "press",
+    "observed": 0,
+    "phase": "run",
+    "lane": 0
+  },
+  {
+    "type": "assert",
+    "label": "T06 start",
+    "frame": 0,
+    "expected": {
+      "seed": 15247,
+      "mode": "标准",
+      "frame": 0,
+      "remaining": 3000,
+      "units": 0,
+      "speed": 10,
+      "lane": 0,
+      "boost": 600,
+      "next": 0,
+      "color": "蓝",
+      "ports": "蓝红",
+      "splits": [],
+      "routes": [],
+      "route": 0,
+      "checks": 0,
+      "phase": "run",
+      "reason": "",
+      "score": null
+    },
+    "actual": {
+      "seed": 15247,
+      "mode": "标准",
+      "frame": 0,
+      "remaining": 3000,
+      "units": 0,
+      "speed": 10,
+      "lane": 0,
+      "boost": 600,
+      "next": 0,
+      "color": "蓝",
+      "ports": "蓝红",
+      "splits": [],
+      "routes": [],
+      "route": 0,
+      "checks": 0,
+      "phase": "run",
+      "reason": "",
+      "score": null
+    },
+    "ok": true
+  },
+  {
+    "type": "assert",
+    "label": "T06 checkpoint",
+    "frame": 0,
+    "expected": {
+      "seed": 15247,
+      "mode": "标准",
+      "frame": 0,
+      "remaining": 3000,
+      "units": 0,
+      "speed": 10,
+      "lane": 0,
+      "boost": 600,
+      "next": 0,
+      "color": "蓝",
+      "ports": "蓝红",
+      "splits": [],
+      "routes": [],
+      "route": 0,
+      "checks": 0,
+      "phase": "run",
+      "reason": "",
+      "score": null
+    },
+    "actual": {
+      "seed": 15247,
+      "mode": "标准",
+      "frame": 0,
+      "remaining": 3000,
+      "units": 0,
+      "speed": 10,
+      "lane": 0,
+      "boost": 600,
+      "next": 0,
+      "color": "蓝",
+      "ports": "蓝红",
+      "splits": [],
+      "routes": [],
+      "route": 0,
+      "checks": 0,
+      "phase": "run",
+      "reason": "",
+      "score": null
+    },
+    "ok": true
+  },
+  {
+    "type": "assert",
+    "label": "T06 HUD",
+    "frame": 0,
+    "expected": {
+      "phase": "run",
+      "clock": "50.00",
+      "meter": "0",
+      "lane": "当前 · 左道"
+    },
+    "actual": {
+      "phase": "run",
+      "clock": "50.00",
+      "meter": "0",
+      "lane": "当前 · 左道"
+    },
+    "ok": true
+  },
+  {
+    "type": "input",
+    "id": "T06",
+    "frame": 0,
+    "key": "w",
+    "action": "down",
+    "observed": 0,
+    "phase": "run",
+    "lane": 0
+  },
+  {
+    "type": "assert",
+    "label": "T06 after input",
+    "frame": 0,
+    "expected": {
+      "seed": 15247,
+      "mode": "标准",
+      "frame": 0,
+      "remaining": 3000,
+      "units": 0,
+      "speed": 10,
+      "lane": 0,
+      "boost": 600,
+      "next": 0,
+      "color": "蓝",
+      "ports": "蓝红",
+      "splits": [],
+      "routes": [],
+      "route": 0,
+      "checks": 0,
+      "phase": "run",
+      "reason": "",
+      "score": null
+    },
+    "actual": {
+      "seed": 15247,
+      "mode": "标准",
+      "frame": 0,
+      "remaining": 3000,
+      "units": 0,
+      "speed": 10,
+      "lane": 0,
+      "boost": 600,
+      "next": 0,
+      "color": "蓝",
+      "ports": "蓝红",
+      "splits": [],
+      "routes": [],
+      "route": 0,
+      "checks": 0,
+      "phase": "run",
+      "reason": "",
+      "score": null
+    },
+    "ok": true
+  },
+  {
+    "type": "assert",
+    "label": "T06 checkpoint",
+    "frame": 300,
+    "expected": {
+      "seed": 15247,
+      "mode": "标准",
+      "frame": 300,
+      "remaining": 2700,
+      "units": 6000,
+      "speed": 20,
+      "lane": 0,
+      "boost": 300,
+      "next": 1,
+      "color": "黄",
+      "ports": "黄蓝",
+      "splits": [
+        300
+      ],
+      "routes": [
+        0
+      ],
+      "route": 0,
+      "checks": 0,
+      "phase": "run",
+      "reason": "",
+      "score": null
+    },
+    "actual": {
+      "seed": 15247,
+      "mode": "标准",
+      "frame": 300,
+      "remaining": 2700,
+      "units": 6000,
+      "speed": 20,
+      "lane": 0,
+      "boost": 300,
+      "next": 1,
+      "color": "黄",
+      "ports": "黄蓝",
+      "splits": [
+        300
+      ],
+      "routes": [
+        0
+      ],
+      "route": 0,
+      "checks": 0,
+      "phase": "run",
+      "reason": "",
+      "score": null
+    },
+    "ok": true
+  },
+  {
+    "type": "assert",
+    "label": "T06 HUD",
+    "frame": 300,
+    "expected": {
+      "phase": "run",
+      "clock": "45.00",
+      "meter": "100",
+      "lane": "当前 · 左道"
+    },
+    "actual": {
+      "phase": "run",
+      "clock": "45.00",
+      "meter": "100",
+      "lane": "当前 · 左道"
+    },
+    "ok": true
+  },
+  {
+    "type": "input",
+    "id": "T06",
+    "frame": 540,
+    "key": "w",
+    "action": "up",
+    "observed": 540,
+    "phase": "run",
+    "lane": 0
+  },
+  {
+    "type": "assert",
+    "label": "T06 after input",
+    "frame": 540,
+    "expected": {
+      "seed": 15247,
+      "mode": "标准",
+      "frame": 540,
+      "remaining": 2460,
+      "units": 10800,
+      "speed": 20,
+      "lane": 0,
+      "boost": 60,
+      "next": 1,
+      "color": "黄",
+      "ports": "黄蓝",
+      "splits": [
+        300
+      ],
+      "routes": [
+        0
+      ],
+      "route": 0,
+      "checks": 0,
+      "phase": "run",
+      "reason": "",
+      "score": null
+    },
+    "actual": {
+      "seed": 15247,
+      "mode": "标准",
+      "frame": 540,
+      "remaining": 2460,
+      "units": 10800,
+      "speed": 20,
+      "lane": 0,
+      "boost": 60,
+      "next": 1,
+      "color": "黄",
+      "ports": "黄蓝",
+      "splits": [
+        300
+      ],
+      "routes": [
+        0
+      ],
+      "route": 0,
+      "checks": 0,
+      "phase": "run",
+      "reason": "",
+      "score": null
+    },
+    "ok": true
+  },
+  {
+    "type": "assert",
+    "label": "T06 checkpoint",
+    "frame": 780,
+    "expected": {
+      "seed": 15247,
+      "mode": "标准",
+      "frame": 780,
+      "remaining": 2220,
+      "units": 13200,
+      "speed": 10,
+      "lane": 0,
+      "boost": 60,
+      "next": 2,
+      "color": "红",
+      "ports": "红黄",
+      "splits": [
+        300,
+        780
+      ],
+      "routes": [
+        0,
+        0
+      ],
+      "route": 0,
+      "checks": 0,
+      "phase": "run",
+      "reason": "",
+      "score": null
+    },
+    "actual": {
+      "seed": 15247,
+      "mode": "标准",
+      "frame": 780,
+      "remaining": 2220,
+      "units": 13200,
+      "speed": 10,
+      "lane": 0,
+      "boost": 60,
+      "next": 2,
+      "color": "红",
+      "ports": "红黄",
+      "splits": [
+        300,
+        780
+      ],
+      "routes": [
+        0,
+        0
+      ],
+      "route": 0,
+      "checks": 0,
+      "phase": "run",
+      "reason": "",
+      "score": null
+    },
+    "ok": true
+  },
+  {
+    "type": "assert",
+    "label": "T06 HUD",
+    "frame": 780,
+    "expected": {
+      "phase": "run",
+      "clock": "37.00",
+      "meter": "220",
+      "lane": "当前 · 左道"
+    },
+    "actual": {
+      "phase": "run",
+      "clock": "37.00",
+      "meter": "220",
+      "lane": "当前 · 左道"
+    },
+    "ok": true
+  },
+  {
+    "type": "FIRST_DIFFERENCE",
+    "label": "T06",
+    "frame": 1500,
+    "expected": {
+      "seed": 15247,
+      "mode": "标准",
+      "frame": 1500,
+      "remaining": 1500,
+      "units": 20400,
+      "speed": 10,
+      "lane": 0,
+      "boost": 60,
+      "next": 3,
+      "color": "终",
+      "ports": "终终",
+      "splits": [
+        300,
+        780,
+        1500
+      ],
+      "routes": [
+        0,
+        0,
+        0
+      ],
+      "route": 0,
+      "checks": 0,
+      "phase": "run",
+      "reason": "",
+      "score": null
+    },
+    "actual": {
+      "seed": 15247,
+      "mode": "标准",
+      "frame": 1500,
+      "remaining": 1500,
+      "units": 20400,
+      "speed": 10,
+      "lane": 0,
+      "boost": 60,
+      "next": 3,
+      "color": "终",
+      "ports": "终终",
+      "splits": [
+        300,
+        780,
+        1500
+      ],
+      "routes": [
+        0,
+        0,
+        1
+      ],
+      "route": 1,
+      "checks": 0,
+      "phase": "run",
+      "reason": "",
+      "score": null
+    },
+    "ok": false
+  },
+  {
+    "type": "FAIL",
+    "message": "First difference T06 frame=1500",
+    "errors": [],
+    "assertions": 1510,
+    "frames": 1500
+  }
+]
